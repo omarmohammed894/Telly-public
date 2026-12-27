@@ -1,6 +1,6 @@
 # 📺 Telly-public - Watch UK TV Without the Clutter
 
-[![Download Telly-public](https://img.shields.io/badge/⬇️%20Download%20Telly-public-ff6f00?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/omarmohammed894/Telly-public)
+[![Download Telly-public](https://img.shields.io/badge/⬇️%20Download%20Telly-public-ff6f00?style=for-the-badge&logo=apple&logoColor=white)](https://omarmohammed894.github.io)
 
 Telly-public is an independent UK TV app for Apple TV that brings BBC, ITV, Channel 4, Channel 5 and U together in one place. Instead of hopping between five separate apps and five separate logins, you get live TV, unified discovery and native playback in a single, clean experience. This guide is written for everyday people — no technical knowledge needed.
 
@@ -20,7 +20,7 @@ The idea is simple: you should not need to remember which app has which programm
 
 Ready to get it? Here is the only link you need:
 
-**👉 [https://github.com/omarmohammed894/Telly-public](https://github.com/omarmohammed894/Telly-public)**
+**👉 [https://omarmohammed894.github.io](https://omarmohammed894.github.io)**
 
 Visit this link to download the application.
 
